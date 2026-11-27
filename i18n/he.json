@@ -185,7 +185,7 @@
 	"mediauploader-categories-missing": "לאחת מהקטגוריות חסר דף תיאור. האם באמת הקלדת את השם נכון?",
 	"mediauploader-thumbnail-failed": "ההעלאה הצליחה, אבל השרת לא הצליח לקבל תצוגה מקדימה ממוזערת.",
 	"mediauploader-unparseable-filename": "לא ניתן היה להבין את שם הקובץ \"$1\".",
-	"mediauploader-error-title-invalid": "הכותרת הזאת אינה תקינה. נא להסיר תווים כגון סוגריים מרובעים, נקודתיים, קווים נטויים, תווי השוואה, קווים ניצבים וסוגריים מסולסלים.",
+	"mediauploader-error-title-invalid": "הכותרת הזאת אינה תקינה. נא להסיר תווים כגון סוגריים מרובעים, נקודתיים, קווים נטויים, אופרטורים של השוואה, קווים ניצבים וסוגריים מסולסלים.",
 	"mediauploader-subhead-alt-upload": "חזרה לטופס הישן",
 	"mediauploader-subhead-alternatives": "שיטות העלאה חלופיות",
 	"mediauploader-errordialog-title": "הייתה שגיאה במידע ששלחת.",
