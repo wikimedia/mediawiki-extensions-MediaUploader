@@ -2,7 +2,8 @@
 	"@metadata": {
 		"authors": [
 			"Jeeputer",
-			"Mohammad ebz"
+			"Mohammad ebz",
+			"LProfo"
 		]
 	},
 	"mediauploader-api-error-aborted": "بارگذاری متوقف شد",
@@ -16,6 +17,7 @@
 	"mediauploader-upload-count": "$1 {{PLURAL:$2|پرونده}} از $2 {{PLURAL:$2|پرونده}} بارگذاری شد",
 	"mediauploader-copy-metadata-button": "رونوشت",
 	"mediauploader-copy-metadata-button-undo": "واگردانی",
+	"mediauploader-copied-metadata": "کپی شد!",
 	"mediauploader-copy-location": "رونویسی مکان",
 	"mediauploader-copy-other": "رونویسی اطلاعات دیگر",
 	"mediauploader-select-date": "انتخاب تاریخ",
