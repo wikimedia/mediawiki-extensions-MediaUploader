@@ -11,7 +11,7 @@
 	"mediauploader-step-file": "بارگذاری",
 	"mediauploader-step-thanks": "استفاده",
 	"mediauploader-queued": "در صف...",
-	"mediauploader-override": "با این وجود بارگذاری شود",
+	"mediauploader-override": "به‌هرحال بارگذاری شود",
 	"mediauploader-file-retry": "تلاش برای انجام دوبارهٔ بارگذاری‌های ناموفق",
 	"mediauploader-file-all-failed": "هیچ‌یک از بارگذاری‌ها موفق نبودند.",
 	"mediauploader-upload-count": "$1 {{PLURAL:$2|پرونده}} از $2 {{PLURAL:$2|پرونده}} بارگذاری شد",
