@@ -1,8 +1,12 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"apihelp-query+allcampaigns-param-limit": "واپس کرݨ کیتے مہماں دی تعداد۔"
+	"apihelp-query+allcampaigns-summary": "ساریاں MediaUploader مہماں گݨو۔",
+	"apihelp-query+allcampaigns-param-enabledonly": "صرف چالو مہماں لسٹ کرو۔",
+	"apihelp-query+allcampaigns-param-limit": "واپس کرݨ کیتے مہماں دی تعداد۔",
+	"apihelp-query+allcampaigns-example-1": "چالو مہماں گݨو"
 }
